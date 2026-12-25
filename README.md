@@ -1,4 +1,16 @@
-# :construction: README em construção ! :construction:
+# Recipes-App
+
+Aplicação React com busca de receitas e telas para favoritos e receitas concluídas.
+
+## Por onde começar
+
+- [src/components/FavoriteCard.jsx](./src/components/FavoriteCard.jsx)
+- [src/components/DoneCard.jsx](./src/components/DoneCard.jsx)
+
+## Sugestão de validação
+
+Conferir a persistência de uma receita favorita e a situação sem resultados.
+
 <!-- Olá, Tryber!
 Esse é apenas um arquivo inicial para o README do seu projeto.
 É essencial que você preencha esse documento por conta própria, ok?
